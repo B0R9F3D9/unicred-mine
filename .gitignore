@@ -1,0 +1,35 @@
+# Rust build artifacts
+target/
+**/target/
+unicred-gpu
+*.o
+*.air
+*.metallib
+
+# Secrets and credentials (NEVER commit to GitHub!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+servers.txt
+!servers.txt.example
+.ts-authkey
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded third-party site bundles
+vendor/
+
+# OS and Editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

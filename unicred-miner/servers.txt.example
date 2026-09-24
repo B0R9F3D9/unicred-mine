@@ -1,0 +1,12 @@
+# List of rented GPU servers for cluster_ssh.py
+# Format: user@host:port [optional ssh arguments like -i key.pem]
+# Lines starting with # are ignored.
+
+# Example Vast.ai instance:
+# root@194.87.12.34:22 -i ~/.ssh/vast_id_rsa
+
+# Example RunPod instance:
+# root@109.205.45.67:12345 -i ~/.ssh/runpod_key
+
+# Example custom server:
+# ubuntu@gpu-server-1.com:22 -i ~/.ssh/id_ed25519
